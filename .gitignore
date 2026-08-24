@@ -1,0 +1,17 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE specific
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS specific
+.DS_Store
+Thumbs.db
